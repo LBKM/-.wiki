@@ -75,6 +75,10 @@ Mini-ATX — 11.2 × 8.2 дюйма
 <li data-section-id="1ou1pyv" data-start="1000" data-end="1037">
 9.6 × 9.6 дюймов (квадратная плата)
 </li>
+<img width="235" height="252" alt="image" src="https://github.com/user-attachments/assets/77ab2f6d-fee2-4227-8feb-3faa06d4d986" />
+
+<img width="360" height="233" alt="image" src="https://github.com/user-attachments/assets/756f30ab-8afc-48fd-90a4-a99f1d27e3b9" />
+
 </ul>
 <hr data-start="1039" data-end="1042">
 <h3 data-section-id="1bd6bcq" data-start="1044" data-end="1058"> FlexATX</h3>
