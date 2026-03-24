@@ -213,4 +213,6 @@ WTX — для серверов и мощных систем
 </ul>
 <!--EndFragment-->
 </body>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a76a0f1-20f2-4c69-ad2c-ca74480f1d9a" />
+
 </html>
